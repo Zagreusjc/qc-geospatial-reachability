@@ -1,0 +1,5 @@
+# Extra packages for the planner dashboard (on top of ../requirements.txt).
+# Install inside the project's venv:
+#   pip install -r app/requirements-dashboard.txt
+streamlit>=1.50,<2
+streamlit-folium>=0.25
